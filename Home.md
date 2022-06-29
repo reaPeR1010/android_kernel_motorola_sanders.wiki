@@ -13,7 +13,7 @@ Just an Upstreamed and Optimized Kernel Tuned for Better Overall Performance wit
 ***
 The Kernel is made for Motorola Moto G5s Plus (sanders) and should not be flashed in any other device.
 
-1. Grab the latest build from the release page of the Kernel Repo.
+1. Grab the latest build from [releases](https://github.com/reaPeR1010/android_kernel_motorola_sanders/releases).
 1. Place the downloaded kernel in your internal storage.
 1. Reboot to recovery.
 1. Flash the Zip
